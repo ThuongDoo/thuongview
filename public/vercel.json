@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://thuongview-vps.nayva.cloud/api/$1"
+    },
+    {
+      "source": "/auth/(.*)",
+      "destination": "https://thuongview-vps.nayva.cloud/auth/$1"
+    }
+  ]
+}
